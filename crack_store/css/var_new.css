@@ -1,0 +1,74 @@
+/* Variables */
+
+:root {
+    --def-text-color: #ffff;
+    --body-bg-color: #143f43;
+    --head-font-size: 16px;
+}
+
+body {
+    background-color: var(--body-bg-color);
+
+}
+
+h1 {
+    --loc-font: 50px;
+    color: #ffff;
+    font-size: var(--loc-font);
+    font-size: var(--head-font-size);
+}
+
+p {
+    color: burlywood;
+    font-size: var(--head-font-size);
+}
+
+.box {
+    border: 2px solid white;
+    padding: 2rem;
+
+}
+
+/*CAlc()  */
+.box-calc {
+    border: 2px solid wheat;
+    padding: 2rem;
+    width: calc(100% - 80%);
+    height: calc(50vh - 2rem);
+}
+
+
+/*clamp()*/
+.font-clamp {
+    color: #ffff;
+    font-size: clamp(1rem, 4vw, 3rem);
+}
+
+/* min-max */
+.min {
+    border: 2px solid white;
+    padding: 2rem;
+    width: min(100%, 1200px);
+    color: burlywood;
+    
+}
+
+.max {
+    border: 2px solid white;
+    padding: 2rem;
+    color: burlywood;
+    height: max(50vh, 300px);
+}
+
+.filter-img{
+    /* filter: blur(1px);
+    filter: brightness(1.1s);
+    filter: hue-rotate(1); */
+    filter: blur(5px);
+    transition: filter 0.3s;
+
+}
+
+.filter-img:hover{
+    filter: none;
+}

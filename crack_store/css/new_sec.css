@@ -1,0 +1,71 @@
+/* Selector */
+
+/* Universal Selector  ---Symbol (*) */
+
+*{
+    margin: 0;
+}
+
+
+/* Element Selector Or Tag Selector ---Symbol (Tag name ex:h2) */
+
+h2{
+    color: greenyellow;
+}
+
+
+
+/* Class Selector ---Symbol (classname="button") */
+.head1{
+    color: brown;
+}
+
+
+
+/* ID Selector ---Symbol (#)Hashtag */
+#p_align{
+    font-size: 25px;
+    text-align: justify;
+}
+
+
+/* Group Selctor ---Symbol (,) h1,h3,h4,h5,h6 */
+h1,h3,h4,h5,h6{
+    color: chocolate;
+}
+
+
+
+/* Descendant Selector ---Symbol (space)  */
+div p{
+    color: blueviolet;
+    font-size: 25px;
+} 
+
+
+
+/* child Selector ---Symbol (>) */
+.child>h5{
+    color: cadetblue;
+}
+
+
+
+/* Adjacent Sibling Selector  ---Symbol (+) immdietlty after */
+h2+p{
+    font-weight: bold;
+}
+
+
+
+/* General Siblings Selector ---Symbol (~) */
+h3~p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+
+
+/* Attribute Selector ---Symbol (input[type="text"]) */
+input[type="submit"]{
+    border: 1px solid lawngreen;
+}

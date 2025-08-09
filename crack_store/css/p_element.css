@@ -1,0 +1,3 @@
+.before-p::before {
+    content: "\1F600"; /* Unicode escape for 😀 */
+} 

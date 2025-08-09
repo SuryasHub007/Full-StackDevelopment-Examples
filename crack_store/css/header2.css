@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0
+    ;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+}
+
+.head-part{
+    background-color: darkmagenta;
+    color:white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0,0.7);
+}
+
+.text-logo{
+    font-size: 24px;
+    font-weight: bold;
+} 
+
+.navbar ul{
+   list-style: none;
+   display: flex; 
+   gap: 20px;
+} 
+
+.navbar a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    color: rgb(229, 150, 30);
+}
+
+.foot-part{
+    background-color: cadetblue;
+    color:white ;
+    padding: 40px 20px 20px;
+    text-align: center;
+}
+
+.foot-content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.foot-section{
+    flex: 1 1 200px; /*sink and explores*/
+    padding: 10px;
+    
+}
+
+.foot-section h3,h4{
+    color: black;
+    margin-bottom: 10px;
+
+}
+.foot-section a{
+    color: white;
+    text-decoration: none;
+
+}
+
+.links ul{
+    list-style: none;
+
+}
+
+.foot-section a:hover{
+    text-decoration:underline;
+}
+.social-icons a{
+    font-size: 20px;
+    margin: 0 10px;
+}
+.foot-bottom{
+    border-top: 1px solid white;
+    font-size: 13px;
+    font-weight: bold;
+}
+.menu-icon{
+    font-size: 29px;
+    cursor: pointer;
+    display: none;
+}
+#menu-toggle{
+    display: none;
+}
+
+
+@media(max-width:786px){
+    .navbar{
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #db6ee9;
+        width: 100%;
+        display: none;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .navbar ul{
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    .menu-icon{
+        display: block;
+    }
+    #menu-toggle:checked + .menu-icon + .navbar{
+        display: flex;
+    }
+    .foot-content{
+        flex-direction: column;
+        align-items: center;
+
+    }
+    main iframe{
+        width: 100%;
+    }
+}

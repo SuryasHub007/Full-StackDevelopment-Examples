@@ -1,0 +1,169 @@
+
+/* -------------------------------------------User Action Pesudo class */
+/* :hover */
+
+.submit:hover {
+    background-color: cadetblue;
+    color: azure;
+}
+
+/* :active */
+a:active{
+    color: greenyellow;
+}
+
+/* :visited */
+a:visited{
+    color: brown;
+}
+
+/* :focus ,   :focus-visible ,    :focus-within*/ 
+
+input:focus{
+    border: 3px solid green;
+}
+input:focus-visible{
+    border: 3px dashed gold;
+}
+form:focus-within{
+    border: 2px solid black;
+}
+
+/* :targetarget */
+#section1:target{
+    background-color: grey;
+}
+
+
+/* :enabled */
+input:enabled{
+    background-color: antiquewhite;
+}
+
+
+/* :disabled */
+input:disabled{
+    background-color: blueviolet;
+}
+
+
+/* :checked */ 
+
+input[type="checkbox"]:checked{
+    outline: 2px solid red;
+}
+
+
+/* :valid */  
+input:valid{
+    border: 2px solid goldenrod;
+}
+
+/* :invalid */
+input:invalid{
+    border: 2px solid darkred;
+}
+
+
+/* :required */
+input[type="email"]:required {
+    background-color: chartreuse;
+}
+
+/* :read-only */
+input[type="number"]:read-only {
+    background-color: aquamarine;
+}
+
+
+/* ---------------------------------------- Structural Pesudo class  */
+
+/* :first-child */
+li:first-child{
+    color: green;
+}
+
+
+
+/* :last-child */
+li:last-child{
+    color: blue;
+}
+
+
+
+/* :nth-child */
+li:nth-child(2){
+    font-weight: bold;
+}
+
+
+/* :nth-last-child */  
+li:nth-last-child(2){
+    color: brown;
+}
+
+
+
+/* :only-child */
+p:only-child{
+    background-color: aqua;
+
+}
+
+
+
+/* :first-of-type */
+p:first-of-type{
+    font-style: italic;
+}
+
+
+/* :last-of-type */
+p:last-of-type{
+    background-color: black;
+    color: chartreuse;
+}
+
+
+/* :nth-of-type */
+p:nth-of-type(1){
+    color: goldenrod;
+}
+
+
+
+/* :nth-last-of-type */  
+p:nth-last-of-type(2){
+    background-color: black;
+    color: cadetblue;
+}
+
+
+/* :only-of-type */
+span:only-of-type{
+    color: chocolate;
+}
+
+
+/* --------------------------------------------- Negation and Logic */
+
+
+
+/* :not(Selector) */
+p:not(.high){
+    color: rgb(230, 34, 20);
+}
+
+
+/* :is(Selector) */
+:is(h1,h2){
+    color: greenyellow;
+}
+
+
+/* :where(Sector) akready irukura property ah replace panathu*/
+:where(h1,h2){
+    color: blue;
+    border: 2px solid coral;
+}
